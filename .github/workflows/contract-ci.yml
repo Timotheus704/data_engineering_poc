@@ -77,7 +77,7 @@ jobs:
       POSTGRES_READONLY_PASSWORD: poc_readonly_password
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Create .env file
         # Docker Compose requires the .env file to exist as referenced in docker-compose.yml
