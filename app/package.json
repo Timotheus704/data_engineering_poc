@@ -15,7 +15,7 @@
     "@data-engineering-poc/read-only-sql": "file:../packages/read-only-sql",
     "commander": "^14.0.3",
     "dotenv": "^17.4.2",
-    "pg": "^8.12.0"
+    "pg": "^8.22.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
