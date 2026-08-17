@@ -15,11 +15,11 @@
     "@data-engineering-poc/read-only-sql": "file:../packages/read-only-sql",
     "commander": "^14.0.3",
     "dotenv": "^17.4.2",
-    "pg": "^8.12.0"
+    "pg": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
-    "@types/pg": "^8.11.6",
+    "@types/pg": "^8.21.0",
     "typescript": "^6.0.3",
     "ts-node": "^10.9.2"
   }
